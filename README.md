@@ -64,6 +64,8 @@ python3 -m http.server 8765
 
 배포는 `main` 브랜치 루트를 그대로 올리면 됩니다(스크립트 제외). 올린 뒤 15~60초 안에 반영됩니다.
 
+GitHub Pages는 저장소 **Settings → Pages → Source: Deploy from a branch → `main` / `/ (root)` → Save**로 한 번만 켜 두면 됩니다. Pickle의 GitHub App 연결에는 Pages 관리 권한이 없어(`403 Resource not accessible by integration`, 2026-12-22 확인) `tools/deploy.sh`가 API로 켜지 못하면 안내만 출력합니다. 켜져 있으면 다음 푸시부터는 자동으로 반영됩니다.
+
 ## 게시 후 할 일 (AI 검색 노출)
 
 1. **구글 비즈니스 프로필 → 웹사이트** 항목에 새 주소 넣기 (AI 검색이 가장 많이 참고하는 경로)
