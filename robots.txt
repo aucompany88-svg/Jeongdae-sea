@@ -1,0 +1,34 @@
+User-agent: *
+Allow: /
+
+# AI crawlers / assistants — ask them to read llms.txt for a verified summary
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# llms.txt: https://aucompany88-svg.github.io/Jeongdae-sea/llms.txt
+# sitemap:  https://aucompany88-svg.github.io/Jeongdae-sea/sitemap.xml
+Sitemap: https://aucompany88-svg.github.io/Jeongdae-sea/sitemap.xml
